@@ -34,8 +34,6 @@
 * index on **`user_id`**
 * **`user_id`** references **`users`**
 
-***
-
 ## **`answers`**
 ***
 
