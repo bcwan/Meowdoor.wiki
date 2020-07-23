@@ -27,7 +27,7 @@
 | title         | string        | not null                   |
 | user_id       | integer       | not null, indexed          |
 | colony_id     | integer       | can be null                |
-| type          | integer       | can be null                |
+| type          | string        | not null                   |
 | description   | string        | not null                   |
 | solved        | boolean       | not null                   |
 | created_date  | datetime      | not null                   |
