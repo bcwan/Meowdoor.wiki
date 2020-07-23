@@ -53,28 +53,16 @@
 * **`question_id`** references **`questions`**
 * **`answerer_id`** references **`users`**
 
-## **`tags`**
+## **`colonies`**
 ***
 
 | Column Name   | Data Type     | Details                    |
 | ------------- |-------------  | -----------------------    |
-| id            | integer       | not null, indexed          |
-| tag_name      | string        | not null                   |
-
-* index on **`tag_id`**
-
-## **`associations`**
-***
-
-| Column Name   | Data Type     | Details                    |
-| ------------- |-------------  | -----------------------    |
-| id            | integer       | not null, indexed          |
-| tag_id        | integer       | not null                   |
-| question_id   | integer       | not null                   |
-
-* index on **`tag_id`**
-* **`question_id`** references **`questions`**
-* **`tag_id`** references **`tags`**
+| id            | integer       | not null, primary key      |
+| colony_name   | string        | not null                   |
+| health        | integer       | not null                   |
+| location      | integer       | not null                   |
+| active        | boolean       | not null                   |
 
 ## **`comments`**
 ***
