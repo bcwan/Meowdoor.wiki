@@ -85,6 +85,21 @@
 * **`colony_id`** references **`colonies`**
 * **`user_id`** references **`users`**
 
+## **`shifts`**
+***
+
+| Column Name   | Data Type     | Details                    |
+| ------------- |-------------  | -----------------------    |
+| id            | integer       | not null, primary key      |
+| colony_id     | integer       | not null                   |
+| user_id       | integer       | not null                   |
+| type          | integer       | not null                   |
+| description   | string        | not null                   |
+| active        | boolean       | not null                   |
+
+* **`user_id`** references **`users`**
+
+
 ## **`comments`**
 ***
 
