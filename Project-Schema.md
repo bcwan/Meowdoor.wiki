@@ -26,6 +26,7 @@
 | id            | integer       | not null, primary key      |
 | title         | string        | not null                   |
 | user_id       | integer       | not null, indexed          |
+| colony_id     | integer       | can be null                |
 | description   | string        | not null                   |
 | solved        | boolean       | not null                   |
 | created_date  | datetime      | not null                   |
@@ -98,7 +99,7 @@
 * **`comment_id`** references **`comments`**
 * **`colony_id`** references **`colonies`**
 * **`user_id`** references **`users`**
-* can refer only to either a comment, answer, or question, not two or more
+* can refer only to either a comment, answer, colony, or question, not two or more
 
 ## **`downvotes`**
 ***
@@ -116,7 +117,8 @@
 * **`answer_id`** references **`answers`**
 * **`comment_id`** references **`comments`**
 * **`user_id`** references **`users`**
-* can refer only to either a comment, answer, or question, not two or more
+* **`colony_id`** references **`colonies`**
+* can refer only to either a comment, answer, colony, or question, not two or more
 
 ***
 
