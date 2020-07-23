@@ -13,12 +13,13 @@
         email: "meow@spca.org",
       }
     },
-    questions: {
+    posts: {
       21: {
         title: "How do I feed a feral cat?",
         id: 21,
         user_id: 1,
-        colony_id: 1
+        colony_id: 1,
+        type: Question,
         description: "There's a friendly feral cat that lives near me. How do I feed it?",
         solved: false,
       },
@@ -26,7 +27,7 @@
     answers: {
       9: {
         id: 9,
-        question_id: 21,
+        post_id: 21,
         user_id: 82,
         description: "You need to take it easy. Feed the feral cat wet food. Make sure it's comfortable. No rush.",
       }
@@ -64,7 +65,7 @@
        1: {
          id: 1,
          comment_id: null,
-         question_id: null,
+         post_id: null,
          colony_id: 1,
          answer_id: 100,
          user_id: [1, 3, 50]
@@ -74,7 +75,7 @@
        1: {
          id: 1,
          comment_id: null,
-         question_id: null,
+         post_id: null,
          colony_id: 5,
          answer_id: 100,
          user_id: [2, 4, 51]
