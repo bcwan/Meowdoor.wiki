@@ -98,7 +98,7 @@
 | active        | boolean       | not null                   |
 
 * **`user_id`** references **`users`**
-
+* **`colony_id`** references **`colonies`**
 
 ## **`comments`**
 ***
