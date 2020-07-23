@@ -22,21 +22,21 @@ Meowdoor is a neighborhood hub for feral cats. We aim to geolocate all cat colon
 ### 6. Deploy AWS to store photos
  * Utilize AWS to store Cat/Colony photos
  * Show page of colony and cat should display correctly pictures
-### 5. Ask Posts 
+### 7. Ask Posts 
  * Users must be logged in
  * Users must post a question or a report, with a title and description
  * Users can delete a question
  * Users can edit a question or answer
-### 6. Answer Posts and Comments
+### 8. Answer Posts and Comments
  * Users must be logged in
  * Users can post multiple answers
  * Users can delete an answer
-### 7. Search for Posts
+### 9. Search for Posts
  * Users can search for posts
  * Users can search for a question based on keywords
-### 8. Upvote/Downvote 
+### 10. Upvote/Downvote 
  * Users can upvote and downvote the answer, post, or comments
  * An upvote and downvote answer or post affects the user's reputation
-### 9. Production README.md 
+### 11. Production README.md 
  * Lists details of the application and the technologies used
  * Shows people how to deploy the app on their own local computer from Github Repo
