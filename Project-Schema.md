@@ -83,18 +83,14 @@
 | Column Name   | Data Type     | Details                    |
 | ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
-| question_id   | integer       | can be null                |
+| colony_id     | integer       | can be null                |
 | user_id       | integer       | not null, primary key      |
-| answer_id     | integer       | can be null                |
-| contents      | string        | not null                   |
+| description   | string        | not null                   |
 | created_date  | datetime      | not null                   |
 | updated_date  | datetime      | not null                   |
 
-* index on **`question_id, unique: true`**
-* **`question_id`** references **`questions`**
-* **`answer_id`** references **`answers`**
+* **`colony_id`** references **`colony_id`**
 * **`user_id`** references **`users`**
-* can only either be referring to a question or an answer
 
 ## **`upvotes`**
 ***
