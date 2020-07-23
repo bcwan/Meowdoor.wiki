@@ -18,7 +18,7 @@
 * index on **`email, unique: true`**
 * index on **`session_token, unique: true`**
 
-## **`questions`**
+## **`posts`**
 ***
 
 | Column Name   | Data Type     | Details                    |
@@ -27,6 +27,7 @@
 | title         | string        | not null                   |
 | user_id       | integer       | not null, indexed          |
 | colony_id     | integer       | can be null                |
+| type          | integer       | can be null                |
 | description   | string        | not null                   |
 | solved        | boolean       | not null                   |
 | created_date  | datetime      | not null                   |
@@ -41,15 +42,15 @@
 | Column Name   | Data Type     | Details                    |
 | ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
-| question_id   | integer       | not null, indexed          |
+| post_id       | integer       | not null, indexed          |
 | description   | string        | not null                   |
 | user_id       | integer       | not null, indexed          |
 | created_date  | datetime      | not null                   |
 | updated_date  | datetime      | not null                   |
 
-* index on **`question_id`**
+* index on **`post_id`**
 * index on **`user_id`**
-* **`question_id`** references **`questions`**
+* **`post_id`** references **`posts`**
 * **`answerer_id`** references **`users`**
 
 ## **`colonies`**
@@ -107,16 +108,16 @@
 | id            | integer       | not null, primary key      |
 | comment_id    | integer       | can be null                |
 | colony_id     | integer       | can be null                |
-| question_id   | integer       | can be null                |
+| post_id       | integer       | can be null                |
 | answer_id     | integer       | can be null                |
 | user_id       | integer       | not null                   |
 
-* **`question_id`** references **`questions`**
+* **`post_id`** references **`posts`**
 * **`answer_id`** references **`answers`**
 * **`comment_id`** references **`comments`**
 * **`colony_id`** references **`colonies`**
 * **`user_id`** references **`users`**
-* can refer only to either a comment, answer, colony, or question, not two or more
+* can refer only to either a comment, answer, colony, or post, not two or more
 
 ## **`downvotes`**
 ***
@@ -125,17 +126,17 @@
 | ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
 | comment_id    | integer       | can be null                |
-| question_id   | integer       | can be null                |
+| post_id       | integer       | can be null                |
 | answer_id     | integer       | can be null                |
 | user_id       | integer       | not null                   |
 | colony_id     | integer       | can be null                |
 
-* **`question_id`** references **`questions`**
+* **`post_id`** references **`posts`**
 * **`answer_id`** references **`answers`**
 * **`comment_id`** references **`comments`**
 * **`user_id`** references **`users`**
 * **`colony_id`** references **`colonies`**
-* can refer only to either a comment, answer, colony, or question, not two or more
+* can refer only to either a comment, answer, colony, or post, not two or more
 
 ***
 
