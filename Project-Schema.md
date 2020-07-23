@@ -77,6 +77,7 @@
 | user_id       | integer       | not null                   |
 | health        | integer       | not null                   |
 | type          | string        | not null                   |
+| description   | string        | not null                   |
 | age           | integer       | not null                   |
 | gender        | integer       | not null                   |
 
