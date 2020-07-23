@@ -9,76 +9,63 @@
       },
       82: {
         id: 82,
-        username: "sammy_the_redux_slug",
-        email: "sammy@ucsc.edu",
+        username: "meowmers",
+        email: "meow@spca.org",
       }
     },
     questions: {
       21: {
-        title: "How do make a component in React?",
+        title: "How do I feed a feral cat?",
         id: 21,
-        questioner_id: 1,
-        tags_id: [1, 3],
-        description: "I'm having trouble starting my first React component. Any pointers. Thanks.",
+        user_id: 1,
+        colony_id: 1
+        description: "There's a friendly feral cat that lives near me. How do I feed it?",
         solved: false,
-        has_answers: true,
       },
-      199: {
-        title: "Why is React so cool?",
-        id: 199,
-        questioner_id: 2,
-        tags_id: [1, 3],
-        description: "Answer me dudes?",
-        solved: false,
-        has_answers: false,
-      }
     },
     answers: {
       9: {
         id: 9,
         question_id: 21,
-        answerer_id: 82,
-        description: "Study react docs bro",
+        user_id: 82,
+        description: "You need to take it easy. Feed the feral cat wet food. Make sure it's comfortable. No rush.",
+      }
+    },
+    colonies: {
+      9: {
+        id: 9,
+        colony_name: 700 Texas Street Cats,
+        user_id: 82,
+        health: 75,
+        description: "In the north side of Potrero Hill, there are a group of cats that live in an abandoned home. 5 cats.",
+      }
+    },
+    cats: {
+      10: {
+        id: 10,
+        name: Bonji,
+        type: Siamese,
+        user_id: 82,
+        age: 5,
+        gender: Male,
+        health: 90,
+        description: "Bonji is a Siamese cat. We named him after the famous Korean social media Siamese cat, Bonji.",
       }
     },
     comments: {
       10: {
         id: 10,
-        question_id: 21,
-        description: "How does this question work?",
-        answer_id: null,
+        colony_id: 21,
+        description: "There's a couple of cats that live here. They are friendly",
         user_id: 1,
       },
-      12: {
-        id: 12,
-        question_id: null,
-        user_id: 1,
-        answer_id: 21,
-        description: "Just keep at it my friend.",
-      }
-    },
-    tags: {
-      10: {
-        id: 10,
-        tag_name: "JavaScript",
-      },
-      15: {
-        id: 15,
-          tag_name: "React",
-      }
-    },
-    associations: {
-      34: {
-        id: 34,
-        question_id: 1,
-        tag_id: [10, 15]
-      }
     },
     upvote: {
        1: {
          id: 1,
          comment_id: null,
          question_id: null,
+         colony_id: 1,
          answer_id: 100,
          user_id: [1, 3, 50]
        }
@@ -88,6 +75,7 @@
          id: 1,
          comment_id: null,
          question_id: null,
+         colony_id: 5,
          answer_id: 100,
          user_id: [2, 4, 51]
        }
