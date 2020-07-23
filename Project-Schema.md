@@ -73,6 +73,7 @@
 | ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
 | colony_id     | integer       | not null                   |
+| name          | string        | not null                   |
 | user_id       | integer       | not null                   |
 | health        | integer       | not null                   |
 | type          | string        | not null                   |
