@@ -41,6 +41,16 @@
         description: "In the north side of Potrero Hill, there are a group of cats that live in an abandoned home. 5 cats.",
       }
     },
+    shifts: {
+      33: {
+        id: 33,
+        colony_id: 10,
+        user_id: 82,
+        type: Feeding,
+        active: True,
+        description: "Please bring wet food for 9 cats.",
+      }
+    },
     cats: {
       10: {
         id: 10,
