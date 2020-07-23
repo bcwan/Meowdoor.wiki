@@ -88,6 +88,7 @@
 | ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
 | comment_id    | integer       | can be null                |
+| colony_id     | integer       | can be null                |
 | question_id   | integer       | can be null                |
 | answer_id     | integer       | can be null                |
 | user_id       | integer       | not null                   |
@@ -95,6 +96,7 @@
 * **`question_id`** references **`questions`**
 * **`answer_id`** references **`answers`**
 * **`comment_id`** references **`comments`**
+* **`colony_id`** references **`colonies`**
 * **`user_id`** references **`users`**
 * can refer only to either a comment, answer, or question, not two or more
 
@@ -108,6 +110,7 @@
 | question_id   | integer       | can be null                |
 | answer_id     | integer       | can be null                |
 | user_id       | integer       | not null                   |
+| colony_id     | integer       | can be null                |
 
 * **`question_id`** references **`questions`**
 * **`answer_id`** references **`answers`**
