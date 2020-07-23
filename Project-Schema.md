@@ -59,23 +59,28 @@
 | ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
 | colony_name   | string        | not null                   |
+| user_id       | integer       | not null                   |
 | health        | integer       | not null                   |
 | location      | integer       | not null                   |
 | active        | boolean       | not null                   |
 
-## **`cat`**
+* **`user_id`** references **`users`**
+
+## **`cats`**
 ***
 
 | Column Name   | Data Type     | Details                    |
 | ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
 | colony_id     | integer       | not null                   |
+| user_id       | integer       | not null                   |
 | health        | integer       | not null                   |
 | type          | string        | not null                   |
 | age           | integer       | not null                   |
 | gender        | integer       | not null                   |
 
 * **`colony_id`** references **`colonies`**
+* **`user_id`** references **`users`**
 
 ## **`comments`**
 ***
