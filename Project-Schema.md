@@ -63,6 +63,20 @@
 | location      | integer       | not null                   |
 | active        | boolean       | not null                   |
 
+## **`cat`**
+***
+
+| Column Name   | Data Type     | Details                    |
+| ------------- |-------------  | -----------------------    |
+| id            | integer       | not null, primary key      |
+| colony_id     | integer       | not null                   |
+| health        | integer       | not null                   |
+| type          | string        | not null                   |
+| age           | integer       | not null                   |
+| gender        | integer       | not null                   |
+
+* **`colony_id`** references **`colonies`**
+
 ## **`comments`**
 ***
 
